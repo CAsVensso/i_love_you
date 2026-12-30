@@ -877,3 +877,95 @@ body.lightbox-open {
         right: 20px;
     }
 }
+   
+/* =========================================
+   PERSONAL STORY
+   ========================================= */
+
+.story-section {
+    padding: 150px 8%;
+    background: var(--surface);
+}
+
+.story-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.story-inner > .section-number {
+    text-align: center;
+    margin-bottom: 110px;
+}
+
+.story-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 85px;
+}
+
+.story-copy {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(21px, 3vw, 27px);
+    line-height: 1.8;
+    color: #d3c8b5;
+}
+
+.story-copy p + p {
+    margin-top: 25px;
+}
+
+.story-shot {
+    width: fit-content;
+    max-width: 75%;
+    margin: 0 auto;
+}
+
+.story-shot:nth-of-type(even) {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.story-shot img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 650px;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    filter: none;
+    cursor: zoom-in;
+    box-shadow: 0 15px 50px rgba(0,0,0,.2);
+}
+
+@media (max-width: 650px) {
+    .story-section {
+        padding: 110px 7%;
+    }
+
+    .story-inner > .section-number {
+        margin-bottom: 75px;
+    }
+
+    .story-flow {
+        gap: 55px;
+    }
+
+    .story-copy {
+        font-size: 21px;
+        line-height: 1.75;
+    }
+
+    .story-shot {
+        max-width: 94%;
+    }
+
+    .story-shot:nth-of-type(even) {
+        margin-left: auto;
+        margin-right: 0;
+    }
+}
+
