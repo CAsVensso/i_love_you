@@ -5,15 +5,13 @@
    ========================================= */
 
 :root {
-
-:root {
     --background: #111214;
     --surface: #191B1F;
     --paper: #C8C3BA;
     --muted: #777A80;
     --accent: #9299A5;
+    --line: rgba(192, 190, 192, .13);
 }
-
 
 * {
     margin: 0;
