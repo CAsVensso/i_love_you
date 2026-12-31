@@ -996,29 +996,89 @@ body.lightbox-open {
     }
 }
    
+
 /* =========================================
-   DARK COLOR PALETTE
+   DARK PALETTE — FINAL
    ========================================= */
 
+:root {
+    --background: #101114;
+    --surface: #181A1F;
+    --paper: #C0BEC0;
+    --muted: #85858B;
+    --accent: #9298A5;
+    --line: rgba(192, 190, 192, .13);
+}
+
 body {
-    background: #111214;
-    color: #BDB8AF;
+    background: #101114;
+    color: #C0BEC0;
 }
 
+/* STORY */
 .story-section {
-    background: #191B1F;
+    background: #181A1F;
 }
 
-.introduction,
-.gallery-section {
-    background-color: #111214;
+.story-copy {
+    color: #C0BEC0;
 }
 
+/* GALLERY */
+.gallery-section,
+.introduction {
+    background: #101114;
+}
+
+/* LETTER */
 .letter-section {
-    background-color: #C8C3BA;
+    background: #202227;
+    color: #D0CED0;
 }
 
-.newyear-section {
-    background-color: #111214;
+.letter-inner .section-number {
+    color: #9298A5;
 }
-   
+
+.letter-inner h2,
+.letter-inner h2 i {
+    color: #D0CED0;
+}
+
+.letter-text,
+.letter-text p {
+    color: #C4C2C5;
+}
+
+.letter-signature {
+    border-color: rgba(192, 190, 192, .2);
+}
+
+/* NEW YEAR */
+.newyear-section {
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            #252830,
+            #101114 75%
+        );
+}
+
+.newyear-year {
+    color: rgba(192, 190, 192, .09);
+}
+
+/* HERO DETAILS */
+.hero h1 span {
+    color: #A7A9B2;
+}
+
+.hero-description {
+    color: #B5B3B7;
+}
+
+/* GENERAL */
+::selection {
+    background: #555B68;
+    color: #F0EFF0;
+}
