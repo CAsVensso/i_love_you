@@ -969,3 +969,28 @@ body.lightbox-open {
     }
 }
 
+/* LETTER — READABILITY FIX */
+
+.letter-text {
+    color: #302d27;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.8;
+    opacity: 1;
+}
+
+.letter-text p {
+    color: #302d27;
+    font-style: normal;
+    opacity: 1;
+}
+
+@media (max-width: 650px) {
+    .letter-text {
+        font-size: 21px;
+        line-height: 1.75;
+    }
+}
+   
