@@ -5,13 +5,15 @@
    ========================================= */
 
 :root {
-    --background: #191916;
-    --surface: #22221e;
-    --paper: #d3c8b5;
-    --muted: #918a7c;
-    --accent: #aa987b;
-    --line: rgba(211, 200, 181, .19);
+
+:root {
+    --background: #111214;
+    --surface: #191B1F;
+    --paper: #C8C3BA;
+    --muted: #777A80;
+    --accent: #9299A5;
 }
+
 
 * {
     margin: 0;
@@ -992,5 +994,31 @@ body.lightbox-open {
         font-size: 21px;
         line-height: 1.75;
     }
+}
+   
+/* =========================================
+   DARK COLOR PALETTE
+   ========================================= */
+
+body {
+    background: #111214;
+    color: #BDB8AF;
+}
+
+.story-section {
+    background: #191B1F;
+}
+
+.introduction,
+.gallery-section {
+    background-color: #111214;
+}
+
+.letter-section {
+    background-color: #C8C3BA;
+}
+
+.newyear-section {
+    background-color: #111214;
 }
    
